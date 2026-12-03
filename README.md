@@ -2,6 +2,10 @@
 
 # Laravel Rust Tolt
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-tolt?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-tolt/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tolt/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-tolt/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-tolt?style=flat-square)](LICENSE.md)
+
 [Tolt](https://tolt.com) affiliate API client for [Laravel for Rust](https://laravel.com/rust): programs, partners, customers, clicks, links, commissions, transactions and promotion codes. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-tolt](https://github.com/jeffersongoncalves/laravel-tolt).
