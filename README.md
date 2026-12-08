@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-tolt](https://github.com/jeffersongonca
 
 ```toml
 [dependencies]
-laravel-rust-tolt = "0.2"
+jeffersongoncalves-laravel-rust-tolt = "0.2"
 ```
 
 ```rust

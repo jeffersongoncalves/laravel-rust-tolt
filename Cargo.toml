@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-tolt"
+name = "jeffersongoncalves-laravel-rust-tolt"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Tolt affiliate API client (partners, links, commissions, transact
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-tolt"
 keywords = ["laravel", "tolt", "affiliates", "api-client"]
+
+[lib]
+name = "laravel_rust_tolt"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
